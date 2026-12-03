@@ -1,0 +1,30 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class dictionary;
+    location "constant";
+    object richardsProperties;
+}
+
+model Gardner;
+// SI values. Kx and Kz are hydraulic conductivities, NOT intrinsic permeabilities.
+L 100;
+Hs 10;
+Hu 2;
+width 1;
+Kx 1.1574074074074073e-05;
+Kz 1.1574074074074074e-06;
+Ss 0.001;
+Sy 0.2;
+kappa 0.5;
+alpha 0.5;
+// Numerical controls, not literature validation thresholds.
+// Residual L1 budget = 1e-8 times reference Q at Q*=0.005, in m3/s.
+headTolerance 1e-11;
+balanceTolerance 5.7870370370370377e-16;
+maxPicard 80;
+pulses
+(
+
+);

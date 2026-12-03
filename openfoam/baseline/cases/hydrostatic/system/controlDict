@@ -1,0 +1,24 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class dictionary;
+    location "system";
+    object controlDict;
+}
+
+application recessionRichardsFoam;
+startFrom startTime;
+startTime 0;
+stopAt endTime;
+endTime 45471.614491006214;
+deltaT 4547.1614491006212;
+writeControl timeStep;
+writeInterval 10;
+purgeWrite 0;
+writeFormat ascii;
+writePrecision 15;
+writeCompression off;
+timeFormat general;
+timePrecision 14;
+runTimeModifiable false;
